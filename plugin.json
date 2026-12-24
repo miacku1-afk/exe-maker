@@ -1,0 +1,5 @@
+{
+  "name": "exe-maker",
+  "version": "2.0.0",
+  "description": "Build Windows .exe programs and Minecraft Fabric mods, and deliver them with instructions."
+}

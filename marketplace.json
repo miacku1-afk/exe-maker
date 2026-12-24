@@ -1,0 +1,5 @@
+{
+  "name": "exe-maker-market",
+  "owner": { "name": "exe-maker author" },
+  "plugins": [ { "name": "exe-maker", "source": "./" } ]
+}
